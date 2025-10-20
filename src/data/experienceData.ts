@@ -1,0 +1,77 @@
+import type { Experience } from "@/types/experience";
+
+export const experiences: Experience[] = [
+  
+  {
+    company: "Braga Technologies",
+    role: "Cartography Map Ops",
+    start: "June 2024",
+    end: "June 2025",
+    location: "Bandung",
+    image: "/images/braga.png",
+    bullets: [
+      "Identified issues with road route polylines used in Gojek app maps in Indonesia, Singapore, and Vietnam using data from JIRA, Cartographic Web Portal, and QGIS.",
+      "Identified data quality for the accuracy of POI (Point of Interest) locations and the accuracy of AOI (Area of ​​Interest) coverage on maps used in the Gojek app for Indonesia, Singapore, and Vietnam using the Cartographic Web Portal",
+      "Identified Google route issues using the Google Maps platform and reported them to Google to improve the Google routes used in Gojek app maps",
+      "Edited road routes, such as creating and correcting road polylines, creating barrier points for road closures, creating traffic signs, and other route-related tools using JOSM (Java Open Street Map) tool",
+      "Edited POI (Point of Interest) location data and AOI (Area of ​​Interest) polygons using the Cartographic Web Portal",
+    ],
+  },
+  {
+    company: "PT. Graha Artha",
+    location: "Semarang",
+    role: "Geographic Information System Coordinator",
+    start: "Sep 2023",
+    image: "/images/grahaartha.png",
+    end: "Dec 2023",
+
+    bullets: [
+      "Mapped and processed PLN network assets in Weleri District, Kendal Regency.",
+      "Coordinated surveyors and performed data quality control with Mergin Maps and QGIS.",
+      "Controlling surveyor plotting results, including data entry into Mergin Maps and data quality control in QGIS",
+      "Checking the position of surveyor plots using the Streetview plugin in QGIS",
+      "Creating and maintaining data collection forms for surveyors and the Mergin Maps application server through QGIS using the Mergin Maps plugin",
+      "Recording surveyor plotting results daily via Google Sheets",
+      "Synchronizing customer data between surveyor field data entry and PLN data",
+      "Conducting network analysis to examine the connectivity of SR and APP data to JTR (Low Voltage Network) poles using QGIS and ArcGIS",
+      "Creating a geodatabase using ArcGIS for all SHP data required by PLN",
+    ],
+  },
+  {
+    company: "PT. Pola Agung",
+    role: "Hydrology Assistant",
+    start: "May 2023",
+    end: "Aug 2023",
+    image: "/images/polaagung2.png",
+    location: "Jakarta",
+    bullets: [
+      "Assisted in hydrological data collection and analysis for road construction projects.",
+      "Create situation maps around road areas",
+      "Create watersheds or catchment areas bounded by road routes, then mark them with sta and coordinates, and calculate the area of ​​the catchment area.",
+      "Calculate elevation heights in the upstream and downstream areas of rivers, and calculate the length of rivers within the catchment area.",
+      "Analyze average daily maximum rainfall at rainfall stations over various years.",
+      "Calculate rainfall frequency distribution using various methods.",
+      "Analyze design rainfall and determine the design rainfall to be used.",
+      "Calculate rainfall intensity",
+      "Calculate flood discharge using the rational method and the synthetic unit hydrograph (HSS) method, and determine the flood discharge to be used",
+      "Create flood modeling using the HEC RAS ​​application.",
+      "Planning the dimensions of box culvert water channels.",
+      "Assisting in creating project results reports.",
+    ],
+  },
+  {
+    company: "BRIN (Badan Riset dan Inovasi Nasional)",
+    role: "GIS & Remote Sensing Analyst (Internship)",
+    start: "Aug 2021",
+    end: "Jan 2022",
+    image: "/images/brin.png",
+    location: "Jakarta",
+    bullets: [
+      "Processing of Fire Hotspot data for all of Indonesia from 2014 to 2021.",
+      "Processing of Land Cloud Cover data using Landsat 8 imagery for all of Indonesia from 2013 to 2021. Analysis of vegetation change using Landsat 8 imagery in areas with a high level of vulnerability to forest fires in East Kalimantan during the period 2018 to 2019.",
+      "Mapping of burned and unburned land in forest areas in Sumatra, Kalimantan, and West Nusa Tenggara",
+      "Creating a Fire Hotspot Distribution Map in Indonesia from 2014 to 2021, a Map of the Average Percentage of Cloud Cover in Indonesia from 2013 to 2021, and a Map of Vegetation Change in West Kalimantan from 2019 to 2020.",
+      "Creating a report on the final results of the mapping and analysis of forest and land fires.",
+    ],
+  },
+];
